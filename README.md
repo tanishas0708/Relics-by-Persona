@@ -1,2 +1,8 @@
 # Relics by Persona
-A responsive business website for a student-led micro-enterprise, built using HTML, CSS and JavaScript for the IIM Bangalore Website Development final project. It showcases products, tarot packages and Instagram enquiries.
+
+A small business website showcasing tarot readings,
+handmade candles, wire jewellery and mehendi art.
+
+Built using HTML, CSS and JavaScript.
+
+**Live Website:** https://tanishas0708.github.io/Relics-by-Persona/
